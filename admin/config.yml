@@ -1,0 +1,19 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "settings"
+    label: "App Settings"
+    files:
+      - file: "data/settings.json"
+        label: "Control Panel"
+        name: "control_panel"
+        fields:
+          - {label: "Landing Page Background", name: "background_image", widget: "image"}
+          - {label: "Call Button Text", name: "button_text", widget: "string"}
+          - {label: "Welcome Audio (Upload .mp3)", name: "welcome_audio", widget: "file"}
+          - {label: "Prompt Audio (Upload .mp3)", name: "prompt_audio", widget: "file"}
